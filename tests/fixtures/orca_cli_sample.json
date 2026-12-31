@@ -1,0 +1,240 @@
+{
+  "id": "sample-envelope-0001",
+  "ok": true,
+  "result": {
+    "botId": "bot-sample-0001",
+    "botName": "示例bot",
+    "items": [
+      {
+        "uid": "00000000-0000-4000-8000-000000009001",
+        "number": 9001,
+        "owner": {
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "assignee": {
+          "kind": "bot",
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "title": "示例任务：Neon Dash 跑酷关卡节奏优化",
+        "description": "示例事项：调整跑酷关卡节拍。",
+        "doneMeans": "示例验收说明：关卡节奏可流畅运行。",
+        "status": "in_progress",
+        "chat": {
+          "id": "chat-sample-0001",
+          "kind": "chat",
+          "title": "示例会话",
+          "wasHome": false
+        },
+        "madeBy": null,
+        "question": null,
+        "closeNote": null,
+        "wait": null,
+        "links": [],
+        "version": 5,
+        "lastEventId": "e1000",
+        "othersLastEventId": "e1000",
+        "snoozedUntil": null,
+        "lastActivityAt": 1798707103234,
+        "createdAt": 1798694589919,
+        "updatedAt": 1798707103234,
+        "closedAt": null
+      },
+      {
+        "uid": "00000000-0000-4000-8000-000000009002",
+        "number": 9002,
+        "owner": {
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "assignee": {
+          "kind": "bot",
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "title": "示例任务：Neon Dash 音效里程碑",
+        "description": null,
+        "doneMeans": "示例验收说明：里程碑交付物齐全。",
+        "status": "done",
+        "chat": {
+          "id": "chat-sample-0001",
+          "kind": "chat",
+          "title": "示例会话",
+          "wasHome": false
+        },
+        "madeBy": null,
+        "question": null,
+        "closeNote": null,
+        "wait": null,
+        "links": [],
+        "version": 6,
+        "lastEventId": "e1001",
+        "othersLastEventId": "e1001",
+        "snoozedUntil": null,
+        "lastActivityAt": 1798704601134,
+        "createdAt": 1798676227031,
+        "updatedAt": 1798704601134,
+        "closedAt": null
+      },
+      {
+        "uid": "00000000-0000-4000-8000-000000009003",
+        "number": 9003,
+        "owner": {
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "assignee": {
+          "kind": "bot",
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "title": "示例任务：语言学习手册试玩复核",
+        "description": "示例事项：等待试玩后复核新版卡片。",
+        "doneMeans": "示例验收说明：复核通过。",
+        "status": "waiting",
+        "chat": {
+          "id": "chat-sample-0001",
+          "kind": "chat",
+          "title": "示例会话",
+          "wasHome": false
+        },
+        "madeBy": null,
+        "question": null,
+        "closeNote": null,
+        "wait": {
+          "text": "等待你试玩反馈并复核",
+          "at": 1798611078311
+        },
+        "links": [],
+        "version": 7,
+        "lastEventId": "e1002",
+        "othersLastEventId": "e1002",
+        "snoozedUntil": null,
+        "lastActivityAt": 1798614382753,
+        "createdAt": 1798564875461,
+        "updatedAt": 1798614382753,
+        "closedAt": null
+      },
+      {
+        "uid": "00000000-0000-4000-8000-000000009004",
+        "number": 9004,
+        "owner": {
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "assignee": {
+          "kind": "bot",
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "title": "示例任务：自定义脚本工坊样本关",
+        "description": null,
+        "doneMeans": "示例验收说明：样本关可运行。",
+        "status": "waiting",
+        "chat": {
+          "id": "chat-sample-0001",
+          "kind": "chat",
+          "title": "示例会话",
+          "wasHome": false
+        },
+        "madeBy": null,
+        "question": null,
+        "closeNote": null,
+        "wait": {
+          "text": "等待外部接口与平台入口就绪",
+          "at": 1798541337478
+        },
+        "links": [],
+        "version": 8,
+        "lastEventId": "e1003",
+        "othersLastEventId": "e1003",
+        "snoozedUntil": null,
+        "lastActivityAt": 1798541337478,
+        "createdAt": 1798534634065,
+        "updatedAt": 1798541337478,
+        "closedAt": null
+      },
+      {
+        "uid": "00000000-0000-4000-8000-000000009005",
+        "number": 9005,
+        "owner": {
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "assignee": {
+          "kind": "bot",
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "title": "示例任务：自定义脚本工坊改版",
+        "description": null,
+        "doneMeans": "示例验收说明：改版验收完成。",
+        "status": "waiting",
+        "chat": {
+          "id": "chat-sample-0001",
+          "kind": "chat",
+          "title": "示例会话",
+          "wasHome": false
+        },
+        "madeBy": null,
+        "question": null,
+        "closeNote": null,
+        "wait": null,
+        "links": [],
+        "version": 9,
+        "lastEventId": "e1004",
+        "othersLastEventId": "e1004",
+        "snoozedUntil": null,
+        "lastActivityAt": 1798554949169,
+        "createdAt": 1798548024403,
+        "updatedAt": 1798554949169,
+        "closedAt": null
+      },
+      {
+        "uid": "00000000-0000-4000-8000-000000009006",
+        "number": 9006,
+        "owner": {
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "assignee": {
+          "kind": "bot",
+          "botId": "bot-sample-0001",
+          "name": "示例bot"
+        },
+        "title": "示例任务：内部流程整理",
+        "description": "示例事项：已完成的内部流程整理。",
+        "doneMeans": "示例验收说明：内部流程整理完成。",
+        "status": "done",
+        "chat": {
+          "id": "chat-sample-0001",
+          "kind": "home",
+          "title": "示例会话",
+          "wasHome": false
+        },
+        "madeBy": null,
+        "question": null,
+        "closeNote": null,
+        "wait": null,
+        "links": [],
+        "version": 10,
+        "lastEventId": "e1005",
+        "othersLastEventId": "e1005",
+        "snoozedUntil": null,
+        "lastActivityAt": 1798381025700,
+        "createdAt": 1798380867741,
+        "updatedAt": 1798381025700,
+        "closedAt": null
+      }
+    ],
+    "counts": {
+      "in_progress": 1,
+      "done": 2,
+      "waiting": 3
+    }
+  },
+  "_meta": {
+    "runtimeId": "runtime-sample-0001"
+  }
+}

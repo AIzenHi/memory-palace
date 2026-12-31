@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "id": 9001,
+      "title": "示例任务：Neon Dash 优化跑酷关卡节奏",
+      "status": "In Progress",
+      "body": "示例事项：调整第三个关卡的节拍与障碍密度。",
+      "waits_on": "",
+      "updated_at": "2026-12-31",
+      "is_demo": true
+    },
+    {
+      "id": 9002,
+      "title": "示例任务：Neon Dash 补充霓虹跑酷音效",
+      "status": "Done",
+      "body": "示例里程碑：完成首批音效与结算面板。",
+      "waits_on": "",
+      "updated_at": "2026-12-20",
+      "is_demo": true
+    },
+    {
+      "id": 9003,
+      "title": "示例任务：Neon Dash 收集试玩反馈",
+      "status": "Waiting",
+      "body": "示例事项：等你试玩后拍板难度曲线。",
+      "waits_on": "你试玩",
+      "updated_at": "2026-12-30",
+      "is_demo": true
+    },
+    {
+      "id": 9004,
+      "title": "示例任务：语言学习手册试玩复核",
+      "status": "Waiting",
+      "body": "示例事项：新卡片已整理完毕，等待试玩复核。",
+      "waits_on": "你试玩",
+      "updated_at": "2026-12-31",
+      "is_demo": true
+    },
+    {
+      "id": 9005,
+      "title": "示例任务：自定义脚本工坊等待外部接口文档确认",
+      "status": "Waiting",
+      "body": "示例事项：等待外部接口确认后再继续封装脚本。",
+      "waits_on": "外部接口确认",
+      "updated_at": "2026-12-29",
+      "is_demo": true
+    },
+    {
+      "id": 9006,
+      "title": "示例任务：城市沙盘扩展方案待拍板",
+      "status": "Waiting",
+      "body": "示例事项：等待你拍板下一阶段的扩展优先级。",
+      "waits_on": "你拍板",
+      "updated_at": "2026-12-31",
+      "is_demo": true
+    },
+    {
+      "id": 9007,
+      "title": "示例任务：关系图谱布局联调",
+      "status": "In Progress",
+      "body": "示例事项：接入新版力导向布局与导出设置。",
+      "waits_on": "",
+      "updated_at": "2026-12-30",
+      "is_demo": true
+    }
+  ]
+}

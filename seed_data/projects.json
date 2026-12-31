@@ -1,0 +1,766 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "id": "prj_3f8a1c6d9b20",
+      "name": "市政厅",
+      "short_name": "市政厅",
+      "kind": "landmark",
+      "status": "blocked_you",
+      "district_id": "civic",
+      "grid_pos": [
+        20,
+        16
+      ],
+      "summary": "城市决策中枢：聚合各楼待拍板事项，在这里统一审议与分派。",
+      "next_action": "审议 2 项待拍板事项：AI Parkour 方案确认、Neon Dash 试玩反馈",
+      "progress": 50,
+      "tags": [
+        "决策",
+        "中枢",
+        "待拍板"
+      ],
+      "due_date": "2027-01-05",
+      "dependencies": [],
+      "manual_overrides": {},
+      "extensions": {
+        "visual": {
+          "variant": "city_hall"
+        },
+        "orca": {
+          "is_demo": true,
+          "primary_item_id": 9006,
+          "synced_status": "blocked_you",
+          "source_key": "demo_cityhall",
+          "last_sync": "2026-12-31T09:00:00",
+          "items": [
+            {
+              "id": 9006,
+              "title": "示例任务：城市沙盘扩展方案待拍板",
+              "status": "Waiting",
+              "body": "示例事项：等待你拍板下一阶段的扩展优先级。",
+              "waits_on": "你拍板",
+              "updated_at": "2026-12-31",
+              "is_demo": true
+            },
+            {
+              "id": 9008,
+              "title": "示例任务：整理月度项目盘点",
+              "status": "Done",
+              "body": "示例里程碑：完成 16 个示例项目的状态归类。",
+              "waits_on": "",
+              "updated_at": "2026-12-28",
+              "is_demo": true
+            }
+          ]
+        }
+      },
+      "bindings": [
+        {
+          "source": "orca",
+          "external_id": "demo_cityhall",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "prj_9b2e5d7a1c40",
+      "name": "记忆钟楼",
+      "short_name": "记忆钟楼",
+      "kind": "landmark",
+      "status": "active",
+      "district_id": "civic",
+      "grid_pos": [
+        23,
+        20
+      ],
+      "summary": "记忆宫殿入口：沿主街巡游各个记忆桩点，用空间路线把知识串起来。",
+      "next_action": "维护主街巡游路线，补充各区记忆卡片",
+      "progress": 100,
+      "tags": [
+        "记忆宫殿",
+        "Loci",
+        "地标"
+      ],
+      "due_date": "2027-01-20",
+      "dependencies": [
+        "prj_3f8a1c6d9b20"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "visual": {
+          "variant": "clock_tower"
+        }
+      },
+      "bindings": []
+    },
+    {
+      "id": "prj_5c7d2e9f4a10",
+      "name": "智慧图书馆",
+      "short_name": "智慧图书馆",
+      "kind": "landmark",
+      "status": "active",
+      "district_id": "civic",
+      "grid_pos": [
+        16,
+        22
+      ],
+      "summary": "城市知识底座：沉淀各科笔记、项目复盘与记忆卡片，向各区的知识楼供血。",
+      "next_action": "整理算法与语言学习示例卡片，供记忆漫游使用",
+      "progress": 85,
+      "tags": [
+        "知识库",
+        "资料",
+        "地标"
+      ],
+      "due_date": "2027-01-18",
+      "dependencies": [
+        "prj_3f8a1c6d9b20"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "visual": {
+          "variant": "library"
+        }
+      },
+      "bindings": []
+    },
+    {
+      "id": "prj_1d7c3e9a5b60",
+      "name": "Neon Dash",
+      "short_name": "NeonDash",
+      "kind": "game",
+      "status": "active",
+      "district_id": "games",
+      "grid_pos": [
+        3,
+        10
+      ],
+      "summary": "赛博霓虹风节奏跑酷小游戏，首个可玩版本已完成。",
+      "next_action": "看完试玩反馈后决定下一轮关卡与音效",
+      "progress": 80,
+      "tags": [
+        "Godot",
+        "跑酷",
+        "霓虹"
+      ],
+      "due_date": "2026-12-20",
+      "dependencies": [
+        "prj_9b2e5d7a1c40"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "fs": {
+          "path": "",
+          "exists": false,
+          "size_mb": 0.0,
+          "has_godot": false,
+          "has_git": true,
+          "has_package": false,
+          "launch_script": "",
+          "url": "https://github.com/AIzenHi/neon-dash",
+          "markers": [
+            ".git",
+            "README.md"
+          ],
+          "capabilities": [
+            "open_url"
+          ]
+        },
+        "visual": {
+          "variant": "game_arcade"
+        },
+        "orca": {
+          "is_demo": true,
+          "primary_item_id": 9001,
+          "synced_status": "active",
+          "source_key": "demo_neon_dash",
+          "last_sync": "2026-12-31T09:00:00",
+          "items": [
+            {
+              "id": 9001,
+              "title": "示例任务：优化跑酷关卡节奏",
+              "status": "In Progress",
+              "body": "示例事项：调整第三个关卡的节拍与障碍密度。",
+              "waits_on": "",
+              "updated_at": "2026-12-31",
+              "is_demo": true
+            },
+            {
+              "id": 9002,
+              "title": "示例任务：补充霓虹跑酷音效",
+              "status": "Done",
+              "body": "示例里程碑：完成首批音效与结算面板。",
+              "waits_on": "",
+              "updated_at": "2026-12-20",
+              "is_demo": true
+            },
+            {
+              "id": 9003,
+              "title": "示例任务：收集试玩反馈",
+              "status": "Waiting",
+              "body": "示例事项：等你试玩后拍板难度曲线。",
+              "waits_on": "你试玩",
+              "updated_at": "2026-12-30",
+              "is_demo": true
+            }
+          ]
+        }
+      },
+      "bindings": [
+        {
+          "source": "orca",
+          "external_id": "demo_neon_dash",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "prj_4b9a2f7c1e80",
+      "name": "AI Parkour",
+      "short_name": "AI 跑酷",
+      "kind": "game",
+      "status": "blocked_you",
+      "district_id": "games",
+      "grid_pos": [
+        9,
+        10
+      ],
+      "summary": "把 AI 生成的关卡节奏做成跑酷实验：原型已可试跑，正等试玩反馈。",
+      "next_action": "试玩原型并拍板是否进入下一轮关卡扩充",
+      "progress": 90,
+      "tags": [
+        "实验",
+        "跑酷",
+        "试玩"
+      ],
+      "due_date": "2027-01-10",
+      "dependencies": [
+        "prj_1d7c3e9a5b60"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "fs": {
+          "path": "",
+          "exists": false,
+          "size_mb": 0.0,
+          "has_godot": false,
+          "has_git": true,
+          "has_package": false,
+          "launch_script": "",
+          "url": "https://github.com/AIzenHi/ai-parkour",
+          "markers": [
+            ".git",
+            "README.md"
+          ],
+          "capabilities": [
+            "open_url"
+          ]
+        },
+        "visual": {
+          "variant": "game_loft"
+        },
+        "orca": {
+          "is_demo": true,
+          "primary_item_id": 9009,
+          "synced_status": "blocked_you",
+          "source_key": "demo_ai_parkour",
+          "last_sync": "2026-12-31T09:00:00",
+          "items": [
+            {
+              "id": 9009,
+              "title": "示例任务：试玩 AI 跑酷原型",
+              "status": "Waiting",
+              "body": "示例事项：等待试玩反馈后拍板下一轮关卡扩充。",
+              "waits_on": "你试玩",
+              "updated_at": "2026-12-30",
+              "is_demo": true
+            }
+          ]
+        }
+      },
+      "bindings": [
+        {
+          "source": "orca",
+          "external_id": "demo_ai_parkour",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "prj_6e2d9c5b7a30",
+      "name": "Pixel Quest",
+      "short_name": "PixelQ",
+      "kind": "game",
+      "status": "idea",
+      "district_id": "games",
+      "grid_pos": [
+        9,
+        3
+      ],
+      "summary": "像素风横版冒险小游戏的构想：先画出关卡草图，再决定是否动工。",
+      "next_action": "画出第一关核心循环草图（移动、跳跃、收集）",
+      "progress": 15,
+      "tags": [
+        "像素",
+        "冒险",
+        "构想"
+      ],
+      "due_date": "2027-02-01",
+      "dependencies": [
+        "prj_9b2e5d7a1c40"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "visual": {
+          "variant": "game_pagoda"
+        }
+      },
+      "bindings": []
+    },
+    {
+      "id": "prj_9e3c7a2d5b40",
+      "name": "关系图谱工具",
+      "short_name": "关系图谱工具",
+      "kind": "tool",
+      "status": "active",
+      "district_id": "tools",
+      "grid_pos": [
+        29,
+        10
+      ],
+      "summary": "把人物、组织与事件抽成可交互关系图的桌面工具，Electron + Rust 服务端。",
+      "next_action": "补充图谱导出与布局预设",
+      "progress": 55,
+      "tags": [
+        "图谱",
+        "Electron",
+        "Rust"
+      ],
+      "due_date": "2027-01-30",
+      "dependencies": [
+        "prj_5c7d2e9f4a10"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "fs": {
+          "path": "",
+          "exists": false,
+          "size_mb": 0.0,
+          "has_godot": false,
+          "has_git": true,
+          "has_package": false,
+          "launch_script": "",
+          "url": "https://github.com/AIzenHi/relationship-graph",
+          "markers": [
+            ".git",
+            "README.md"
+          ],
+          "capabilities": [
+            "open_url"
+          ]
+        },
+        "visual": {
+          "variant": "tool_lab"
+        },
+        "orca": {
+          "is_demo": true,
+          "primary_item_id": 9007,
+          "synced_status": "active",
+          "source_key": "demo_relgraph",
+          "last_sync": "2026-12-31T09:00:00",
+          "items": [
+            {
+              "id": 9007,
+              "title": "示例任务：关系图谱布局联调",
+              "status": "In Progress",
+              "body": "示例事项：接入新版力导向布局与导出设置。",
+              "waits_on": "",
+              "updated_at": "2026-12-30",
+              "is_demo": true
+            }
+          ]
+        }
+      },
+      "bindings": [
+        {
+          "source": "orca",
+          "external_id": "demo_relgraph",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "prj_5a8d1e6c3f70",
+      "name": "GitHub 项目雷达",
+      "short_name": "GitHub雷达",
+      "kind": "tool",
+      "status": "done",
+      "district_id": "tools",
+      "grid_pos": [
+        36,
+        10
+      ],
+      "summary": "本地 GitHub 项目索引与启动页，帮你在几十个仓库里快速定位想找的项目。",
+      "next_action": "已竣工，可随时打开主页查看示例",
+      "progress": 100,
+      "tags": [
+        "GitHub",
+        "索引",
+        "雷达"
+      ],
+      "due_date": "2026-12-18",
+      "dependencies": [
+        "prj_5c7d2e9f4a10"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "fs": {
+          "path": "",
+          "exists": false,
+          "size_mb": 0.0,
+          "has_godot": false,
+          "has_git": true,
+          "has_package": false,
+          "launch_script": "",
+          "url": "https://github.com/AIzenHi/github-projects",
+          "markers": [
+            ".git",
+            "README.md"
+          ],
+          "capabilities": [
+            "open_url"
+          ]
+        },
+        "visual": {
+          "variant": "tool_stack"
+        }
+      },
+      "bindings": []
+    },
+    {
+      "id": "prj_2c6e8d4a9f10",
+      "name": "自定义脚本工坊",
+      "short_name": "脚本工坊",
+      "kind": "tool",
+      "status": "waiting",
+      "district_id": "tools",
+      "grid_pos": [
+        29,
+        3
+      ],
+      "summary": "把一个反复手动执行的流程封装成自定义脚本，等外部接口确认后继续。",
+      "next_action": "等待外部接口确认后补齐参数校验与示例",
+      "progress": 45,
+      "tags": [
+        "脚本",
+        "自动化",
+        "等待"
+      ],
+      "due_date": "2027-01-25",
+      "dependencies": [],
+      "manual_overrides": {},
+      "extensions": {
+        "visual": {
+          "variant": "tool_workshop"
+        },
+        "orca": {
+          "is_demo": true,
+          "primary_item_id": 9005,
+          "synced_status": "waiting",
+          "source_key": "demo_script_studio",
+          "last_sync": "2026-12-31T09:00:00",
+          "items": [
+            {
+              "id": 9005,
+              "title": "示例任务：等待外部接口文档确认",
+              "status": "Waiting",
+              "body": "示例事项：等待外部接口确认后再继续封装脚本。",
+              "waits_on": "外部接口确认",
+              "updated_at": "2026-12-29",
+              "is_demo": true
+            }
+          ]
+        }
+      },
+      "bindings": [
+        {
+          "source": "orca",
+          "external_id": "demo_script_studio",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "prj_7d1b5a3c9e20",
+      "name": "旧版工具箱",
+      "short_name": "旧版工具箱",
+      "kind": "tool",
+      "status": "archived",
+      "district_id": "tools",
+      "grid_pos": [
+        36,
+        3
+      ],
+      "summary": "早期收集的一批小脚本与批处理工具，已收进档案箱留作参考。",
+      "next_action": "已归档，需要时再翻出来复用",
+      "progress": 100,
+      "tags": [
+        "归档",
+        "脚本",
+        "参考"
+      ],
+      "due_date": "",
+      "dependencies": [],
+      "manual_overrides": {},
+      "extensions": {
+        "visual": {
+          "variant": "tool_editor"
+        }
+      },
+      "bindings": []
+    },
+    {
+      "id": "prj_3c9f2a7e4d50",
+      "name": "语言学习手册",
+      "short_name": "语言学习手册",
+      "kind": "study",
+      "status": "active",
+      "district_id": "study",
+      "grid_pos": [
+        3,
+        29
+      ],
+      "summary": "用记忆卡与场景联想整理外语词汇和句型，配合间隔重复形成长期记忆。",
+      "next_action": "把示例记忆卡替换成自己的高频词与句型",
+      "progress": 60,
+      "tags": [
+        "语言",
+        "学习",
+        "记忆卡"
+      ],
+      "due_date": "2027-01-08",
+      "dependencies": [
+        "prj_5c7d2e9f4a10"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "visual": {
+          "variant": "study_academy"
+        },
+        "orca": {
+          "is_demo": true,
+          "primary_item_id": 9010,
+          "synced_status": "active",
+          "source_key": "demo_language",
+          "last_sync": "2026-12-31T09:00:00",
+          "items": [
+            {
+              "id": 9010,
+              "title": "示例任务：整理语言学习示例卡片",
+              "status": "In Progress",
+              "body": "示例事项：补充 20 个高频词与例句卡片。",
+              "waits_on": "",
+              "updated_at": "2026-12-30",
+              "is_demo": true
+            }
+          ]
+        }
+      },
+      "bindings": [
+        {
+          "source": "orca",
+          "external_id": "demo_language",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "prj_6b4d8e1f9a20",
+      "name": "算法笔记",
+      "short_name": "算法笔记",
+      "kind": "knowledge",
+      "status": "active",
+      "district_id": "study",
+      "grid_pos": [
+        9,
+        29
+      ],
+      "summary": "数据结构与算法学习笔记：二分、排序、复杂度与常见题型的心智模型。",
+      "next_action": "整理二分查找边界条件与复杂度速记卡",
+      "progress": 45,
+      "tags": [
+        "算法",
+        "笔记",
+        "记忆卡"
+      ],
+      "due_date": "2027-01-22",
+      "dependencies": [
+        "prj_5c7d2e9f4a10"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "visual": {
+          "variant": "knowledge_hall"
+        }
+      },
+      "bindings": []
+    },
+    {
+      "id": "prj_1f5a9c2e7d30",
+      "name": "网络小说生成器",
+      "short_name": "网络小说生成器",
+      "kind": "content",
+      "status": "active",
+      "district_id": "content",
+      "grid_pos": [
+        29,
+        29
+      ],
+      "summary": "面向长篇连载的 AI 辅助写作工坊，支持大纲、章节与设定管理。",
+      "next_action": "继续完善三幕大纲模板与章节卡片",
+      "progress": 50,
+      "tags": [
+        "写作",
+        "AI",
+        "网文"
+      ],
+      "due_date": "2027-02-05",
+      "dependencies": [
+        "prj_9b2e5d7a1c40"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "fs": {
+          "path": "",
+          "exists": false,
+          "size_mb": 0.0,
+          "has_godot": false,
+          "has_git": true,
+          "has_package": false,
+          "launch_script": "",
+          "url": "https://github.com/AIzenHi/novelforge",
+          "markers": [
+            ".git",
+            "README.md"
+          ],
+          "capabilities": [
+            "open_url"
+          ]
+        },
+        "visual": {
+          "variant": "content_studio"
+        }
+      },
+      "bindings": []
+    },
+    {
+      "id": "prj_8d2c6b4f1a90",
+      "name": "大肥鱼笑话集",
+      "short_name": "大肥鱼笑话",
+      "kind": "content",
+      "status": "done",
+      "district_id": "content",
+      "grid_pos": [
+        36,
+        29
+      ],
+      "summary": "大肥鱼系列笑话与漫画改编 IP，持续积累段子与形象素材。",
+      "next_action": "已竣工，可继续把新段子整理成四格漫画脚本",
+      "progress": 100,
+      "tags": [
+        "笑话",
+        "漫画",
+        "IP"
+      ],
+      "due_date": "2026-12-22",
+      "dependencies": [
+        "prj_1f5a9c2e7d30"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "fs": {
+          "path": "",
+          "exists": false,
+          "size_mb": 0.0,
+          "has_godot": false,
+          "has_git": true,
+          "has_package": false,
+          "launch_script": "",
+          "url": "https://github.com/AIzenHi/dafeiyu-jokes",
+          "markers": [
+            ".git",
+            "README.md"
+          ],
+          "capabilities": [
+            "open_url"
+          ]
+        },
+        "visual": {
+          "variant": "content_market"
+        }
+      },
+      "bindings": []
+    },
+    {
+      "id": "prj_7b3e9c1a4d80",
+      "name": "灵感卡片收集",
+      "short_name": "灵感卡片",
+      "kind": "content",
+      "status": "idea",
+      "district_id": "content",
+      "grid_pos": [
+        29,
+        36
+      ],
+      "summary": "把日常冒出的灵感做成可检索的卡片，再决定哪些值得做成小项目。",
+      "next_action": "先写下第一条灵感卡片的模板（场景、冲突、点子）",
+      "progress": 10,
+      "tags": [
+        "灵感",
+        "卡片",
+        "构想"
+      ],
+      "due_date": "2027-02-15",
+      "dependencies": [
+        "prj_1f5a9c2e7d30"
+      ],
+      "manual_overrides": {},
+      "extensions": {
+        "visual": {
+          "variant": "content_studio"
+        }
+      },
+      "bindings": []
+    },
+    {
+      "id": "prj_8e4f2a6c9b71",
+      "name": "旧版灵感画板",
+      "short_name": "旧版画板",
+      "kind": "content",
+      "status": "paused",
+      "district_id": "content",
+      "grid_pos": [
+        33,
+        36
+      ],
+      "summary": "早期的在线画板实验，暂停在导出功能与触控适配阶段。",
+      "next_action": "恢复时先补导出与触控适配",
+      "progress": 30,
+      "tags": [
+        "画板",
+        "暂停",
+        "实验"
+      ],
+      "due_date": "2027-02-20",
+      "dependencies": [],
+      "manual_overrides": {},
+      "extensions": {
+        "visual": {
+          "variant": "content_market"
+        }
+      },
+      "bindings": []
+    }
+  ]
+}

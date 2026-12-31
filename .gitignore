@@ -1,0 +1,20 @@
+# Godot 4 import cache
+.godot/
+
+# Runtime data (seeded automatically from seed_data/)
+data/
+
+# Local build artifacts / reports / scratch files
+build/
+reports/
+*.tmp
+*.bak
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db

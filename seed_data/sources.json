@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "local_dir": {
+    "enabled": true,
+    "scan_on_start": false,
+    "roots": [],
+    "exclude_names": [
+      "_archive",
+      "_verify",
+      "__pycache__",
+      ".git",
+      "node_modules",
+      ".godot",
+      "记忆宫殿",
+      "记忆宫殿沙盘"
+    ],
+    "exclude_globs": [
+      "KEmulator*",
+      "*backup*",
+      "*备份*",
+      "*_verify*",
+      "*_archive*",
+      "_*",
+      "~*",
+      "*.tmp"
+    ],
+    "ignored": []
+  },
+  "orca": {
+    "enabled": false,
+    "sync_on_start": false,
+    "command": "orca",
+    "args": [
+      "bot",
+      "item",
+      "list",
+      "--all",
+      "--json",
+      "--limit",
+      "100"
+    ],
+    "bots": [],
+    "timeout_sec": 8,
+    "match_rules": [
+      {
+        "project_key": "demo_neon_dash",
+        "keywords": [
+          "Neon Dash",
+          "NeonDash"
+        ]
+      },
+      {
+        "project_key": "demo_ai_parkour",
+        "keywords": [
+          "AI Parkour",
+          "AI 跑酷",
+          "AI跑酷"
+        ]
+      },
+      {
+        "project_key": "pixel_quest",
+        "keywords": [
+          "Pixel Quest",
+          "PixelQuest"
+        ]
+      },
+      {
+        "project_key": "demo_relgraph",
+        "keywords": [
+          "关系图谱工具",
+          "关系图谱"
+        ]
+      },
+      {
+        "project_key": "github_radar",
+        "keywords": [
+          "GitHub 项目雷达",
+          "GitHub 项目"
+        ]
+      },
+      {
+        "project_key": "demo_script_studio",
+        "keywords": [
+          "自定义脚本工坊",
+          "脚本工坊"
+        ]
+      },
+      {
+        "project_key": "demo_language",
+        "keywords": [
+          "语言学习手册",
+          "语言学习"
+        ]
+      },
+      {
+        "project_key": "algo_notes",
+        "keywords": [
+          "算法笔记"
+        ]
+      },
+      {
+        "project_key": "novel",
+        "keywords": [
+          "网络小说生成器",
+          "网络小说"
+        ]
+      },
+      {
+        "project_key": "joke",
+        "keywords": [
+          "大肥鱼笑话集",
+          "大肥鱼"
+        ]
+      },
+      {
+        "project_key": "inspiration",
+        "keywords": [
+          "灵感卡片收集",
+          "灵感卡片"
+        ]
+      },
+      {
+        "project_key": "demo_cityhall",
+        "keywords": [
+          "市政厅",
+          "城市沙盘"
+        ]
+      },
+      {
+        "project_key": "clock",
+        "keywords": [
+          "记忆钟楼"
+        ]
+      },
+      {
+        "project_key": "library",
+        "keywords": [
+          "智慧图书馆"
+        ]
+      },
+      {
+        "project_key": "old_toolbox",
+        "keywords": [
+          "旧版工具箱"
+        ]
+      },
+      {
+        "project_key": "old_sketch",
+        "keywords": [
+          "旧版灵感画板"
+        ]
+      }
+    ]
+  }
+}

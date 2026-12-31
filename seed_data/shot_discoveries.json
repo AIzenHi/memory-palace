@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "name": "motion-intro",
+      "path": "/demo/projects/motion-intro",
+      "kind": "content",
+      "district_id": "content",
+      "markers": [
+        "package.json"
+      ],
+      "capabilities": [],
+      "virtual": true,
+      "fs": {
+        "path": "",
+        "exists": false,
+        "size_mb": 0.0,
+        "has_godot": false,
+        "has_git": false,
+        "has_package": true,
+        "launch_script": "",
+        "markers": [
+          "package.json"
+        ],
+        "capabilities": []
+      },
+      "source_root": "/demo/projects"
+    },
+    {
+      "name": "sound-sentinel",
+      "path": "/demo/projects/sound-sentinel",
+      "kind": "tool",
+      "district_id": "tools",
+      "markers": [
+        ".git",
+        "README.md"
+      ],
+      "capabilities": [],
+      "virtual": true,
+      "fs": {
+        "path": "",
+        "exists": false,
+        "size_mb": 0.0,
+        "has_godot": false,
+        "has_git": false,
+        "has_package": false,
+        "launch_script": "",
+        "markers": [
+          ".git",
+          "README.md"
+        ],
+        "capabilities": []
+      },
+      "source_root": "/demo/projects"
+    },
+    {
+      "name": "comic",
+      "path": "/demo/projects/comic",
+      "kind": "content",
+      "district_id": "content",
+      "markers": [],
+      "capabilities": [],
+      "virtual": true,
+      "fs": {
+        "path": "",
+        "exists": false,
+        "size_mb": 0.0,
+        "has_godot": false,
+        "has_git": false,
+        "has_package": false,
+        "launch_script": "",
+        "markers": [],
+        "capabilities": []
+      },
+      "source_root": "/demo/projects"
+    },
+    {
+      "name": "weibo-daily",
+      "path": "/demo/projects/weibo-daily",
+      "kind": "content",
+      "district_id": "content",
+      "markers": [],
+      "capabilities": [],
+      "virtual": true,
+      "fs": {
+        "path": "",
+        "exists": false,
+        "size_mb": 0.0,
+        "has_godot": false,
+        "has_git": false,
+        "has_package": false,
+        "launch_script": "",
+        "markers": [],
+        "capabilities": []
+      },
+      "source_root": "/demo/projects"
+    }
+  ]
+}

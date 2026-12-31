@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "cards": [
+    {
+      "id": "loc_clock_method",
+      "project_id": "prj_9b2e5d7a1c40",
+      "prompt": "记忆宫殿 · 桩点法",
+      "content": "把要记的内容挂到熟悉的空间点位：进门、左转、上楼、窗边。每次回忆沿着固定路线走一遍，点位越具体，记忆越牢。",
+      "note": "主入口示例卡片",
+      "created_at": "2026-12-31",
+      "review": {
+        "next_review": "2026-12-31",
+        "interval_days": 1,
+        "review_count": 0,
+        "last_rating": ""
+      }
+    },
+    {
+      "id": "loc_neon_loop",
+      "project_id": "prj_1d7c3e9a5b60",
+      "prompt": "Neon Dash 玩法记忆桩",
+      "content": "看节奏 → 预判障碍 → 起跳 → 落地接拍。把节拍和动作绑成一组，再逐步加快速度。",
+      "note": "示例卡片，可删除修改",
+      "created_at": "2026-12-31",
+      "review": {
+        "next_review": "2026-12-31",
+        "interval_days": 1,
+        "review_count": 0,
+        "last_rating": ""
+      }
+    },
+    {
+      "id": "loc_language_vocab",
+      "project_id": "prj_3c9f2a7e4d50",
+      "prompt": "单词联想记忆法",
+      "content": "把新词拆成熟悉的声音或画面，再造一个夸张的场景；画面越具体、越离谱，第二天越容易想起来。",
+      "note": "示例卡片，可删除修改",
+      "created_at": "2026-12-31",
+      "review": {
+        "next_review": "2026-12-31",
+        "interval_days": 1,
+        "review_count": 0,
+        "last_rating": ""
+      }
+    },
+    {
+      "id": "loc_language_repeat",
+      "project_id": "prj_3c9f2a7e4d50",
+      "prompt": "间隔重复三原则",
+      "content": "第一次当天复习，第二次隔 3 天，第三次隔 7 天；每次先回忆再看答案，记得模糊也要诚实评级。",
+      "note": "示例卡片，可删除修改",
+      "created_at": "2026-12-31",
+      "review": {
+        "next_review": "2027-01-02",
+        "interval_days": 1,
+        "review_count": 0,
+        "last_rating": ""
+      }
+    },
+    {
+      "id": "loc_algo_binary",
+      "project_id": "prj_6b4d8e1f9a20",
+      "prompt": "二分查找边界要点",
+      "content": "明确区间定义：左闭右闭用 left <= right，收缩时 mid ± 1；左闭右开用 left < right，收缩时 right = mid。循环结束后再核对答案位置。",
+      "note": "示例卡片，可删除修改",
+      "created_at": "2026-12-31",
+      "review": {
+        "next_review": "2027-01-02",
+        "interval_days": 1,
+        "review_count": 0,
+        "last_rating": ""
+      }
+    },
+    {
+      "id": "loc_algo_complexity",
+      "project_id": "prj_6b4d8e1f9a20",
+      "prompt": "常见排序复杂度速记",
+      "content": "冒泡/插入/选择 O(n²)，归并/堆/快排平均 O(n log n)；快排最坏 O(n²)，归并稳定且需要额外空间。",
+      "note": "示例卡片，可删除修改",
+      "created_at": "2026-12-31",
+      "review": {
+        "next_review": "2027-01-03",
+        "interval_days": 1,
+        "review_count": 0,
+        "last_rating": ""
+      }
+    },
+    {
+      "id": "loc_novel_three_act",
+      "project_id": "prj_1f5a9c2e7d30",
+      "prompt": "三幕节奏卡",
+      "content": "第一幕立目标，第二幕升级阻碍，第三幕付代价收束；每章结尾留一个未解问题，让读者想翻下一章。",
+      "note": "内容示例卡片，可删除修改",
+      "created_at": "2026-12-31",
+      "review": {
+        "next_review": "2027-01-02",
+        "interval_days": 1,
+        "review_count": 0,
+        "last_rating": ""
+      }
+    }
+  ],
+  "meta": {
+    "updated_at": "2026-12-31",
+    "rating_rules": {
+      "remember": 7,
+      "fuzzy": 3,
+      "forgot": 1
+    }
+  }
+}
